@@ -1,5 +1,13 @@
 # Fertilizer Facet
 
+{% hint style="info" %}
+**Arbitrum · December 24, 2026**
+
+Call `getFertilizerOut(tokenAmountIn)` with the wstETH amount to quote both Fertilizer and LP output. Pass `tokenAmountIn`, `minFertilizerOut` and `minLPTokensOut` to `mintFertilizer`. A purchase reverts if either minimum is missed or no Fertilizer would be issued.
+
+See [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) and [FertilizerFacet.sol](https://github.com/BeanstalkFarms/Beanstalk/blob/b00050bf5d344c3da2440119aa0a225547704075/protocol/contracts/beanstalk/barn/FertilizerFacet.sol).
+{% endhint %}
+
 {% hint style="warning" %}
 Note that this page has not been updated to reflect the current state of Beanstalk, but is left here as a reference.
 {% endhint %}
