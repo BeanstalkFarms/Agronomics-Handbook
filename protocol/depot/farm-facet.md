@@ -1,5 +1,13 @@
 # Farm Facet
 
+{% hint style="info" %}
+**Arbitrum · December 24, 2026**
+
+Nested calls may use only the Ether allocated to them. Unspent Ether and Ether returned through Pipeline remain available to settle the originating call. Pasted data cannot modify a later function selector.
+
+See [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) and [FarmFacet.sol](https://github.com/BeanstalkFarms/Beanstalk/blob/b00050bf5d344c3da2440119aa0a225547704075/protocol/contracts/beanstalk/farm/FarmFacet.sol).
+{% endhint %}
+
 {% hint style="warning" %}
 Note that this page has not been updated to reflect the current state of Beanstalk, but is left here as a reference.
 {% endhint %}

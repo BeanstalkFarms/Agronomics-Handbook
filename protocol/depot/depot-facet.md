@@ -1,5 +1,13 @@
 # Depot Facet
 
+{% hint style="info" %}
+**Arbitrum · December 24, 2026**
+
+Beanstalk rejects nested Depot calls during protected operations. The originating Farm call retains its unspent Ether, including Ether returned through Pipeline.
+
+See [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) and [DepotFacet.sol](https://github.com/BeanstalkFarms/Beanstalk/blob/b00050bf5d344c3da2440119aa0a225547704075/protocol/contracts/beanstalk/farm/DepotFacet.sol).
+{% endhint %}
+
 {% hint style="warning" %}
 Note that this page has not been updated to reflect the current state of Beanstalk, but is left here as a reference.
 {% endhint %}
