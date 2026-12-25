@@ -1,5 +1,13 @@
 # Convert Facet
 
+{% hint style="info" %}
+**Arbitrum · December 24, 2026**
+
+Direct Well Converts revert on a capacity penalty. For Pipeline Converts, `pipelineConvertWithStalkSlippage` lets the caller limit Grown Stalk loss. Zero permits no loss and 10¹⁸ permits full loss. The original `pipelineConvert` permits full loss. A split Convert can create a second, Germinating Deposit.
+
+See [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) and [PipelineConvertFacet.sol](https://github.com/BeanstalkFarms/Beanstalk/blob/b00050bf5d344c3da2440119aa0a225547704075/protocol/contracts/beanstalk/silo/PipelineConvertFacet.sol).
+{% endhint %}
+
 {% hint style="warning" %}
 Note that this page has not been updated to reflect the current state of Beanstalk, but is left here as a reference.
 {% endhint %}
