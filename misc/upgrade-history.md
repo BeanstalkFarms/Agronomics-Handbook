@@ -1,13 +1,25 @@
 # Upgrade History
 
-A catalog of each Beanstalk upgrade, pause/unpause and event change.
+This page lists Beanstalk upgrades and event changes. See the [governance archive](https://github.com/BeanstalkFarms/Beanstalk-Governance-Proposals/tree/master/bip/ebip) for the full text of emergency proposals.
 
+* [Arbitrum update](upgrade-history.md#arbitrum-update)
 * [Beanstalk Upgrades](upgrade-history.md#beanstalk-upgrades)
 * [Event Changes by Block](upgrade-history.md#event-changes-by-block)
 
+## Arbitrum update
+
+On December 24, 2026, [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) superseded the [EBIP-25 pause](https://github.com/BeanstalkFarms/Beanstalk/issues/1203). Both Unripe Well Convert routes reopened at Arbitrum block 536,309,028. The second and third transactions executed at blocks 536,334,327 and 536,334,479. The final Convert Capacity and Fertilizer rules took effect in the third transaction.
+
+### Integration notes
+
+* [Convert quotes](../protocol/silo/convert-facet-1.md) reflect capacity used across blocks. A split Convert emits an `AddDeposit` event for each resulting Deposit. The Pipeline `Convert` event reports the full token output, while the function returns the amount at the reported Stem.
+* [Fertilizer quotes](../protocol/barn/fertilizer-facet.md) return the Fertilizer issued and LP tokens received by Beanstalk. Check both minimums when submitting a purchase.
+* Above peg, the `Sow` event reports the number of Beans burned.
+* A partial fill that leaves too little for a minimum fill emits `PodOrderCancelled` or `PodListingCancelled`. Remove the remainder from the order book.
+
 ## Beanstalk Upgrades
 
-Select a block to view event changes:
+The historical table below runs through EBIP-19. Select a linked block to view event changes.
 
 | Date       | Season | Block                                                                         | Version | Transaction                                                                                                        | Description                                                                                                                                                                                             | Commit                                                                                                          | Event Added                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Event Modified                                                                                                                                                                                                                                           | Event Removed                                                                                                                                                                                                                                                                 | Re-emissions                                 |
 | ---------- | ------ | ----------------------------------------------------------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- |

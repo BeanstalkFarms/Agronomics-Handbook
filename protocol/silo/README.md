@@ -1,5 +1,13 @@
 # Silo
 
+{% hint style="info" %}
+**Arbitrum · December 24, 2026**
+
+Planted Earned Beans are immediately active. Germinating Unripe Deposits cannot be Enrooted. A Convert can carry forward only eligible value, with excess value entering a separate Germinating Deposit.
+
+See [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) and [ConvertFacet.sol](https://github.com/BeanstalkFarms/Beanstalk/blob/b00050bf5d344c3da2440119aa0a225547704075/protocol/contracts/beanstalk/silo/ConvertFacet.sol).
+{% endhint %}
+
 {% hint style="warning" %}
 Note that this page has not been updated to reflect the current state of Beanstalk, but is left here as a reference.
 {% endhint %}

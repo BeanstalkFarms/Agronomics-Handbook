@@ -1,5 +1,13 @@
 # Barn
 
+{% hint style="info" %}
+**Arbitrum · December 24, 2026**
+
+A purchase yields at most one Fertilizer per whole dollar of wstETH. Beanstalk adjusts issuance if the liquidity received falls short of the reference by more than the 1% tolerance.
+
+See [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) and [FertilizerFacet.sol](https://github.com/BeanstalkFarms/Beanstalk/blob/b00050bf5d344c3da2440119aa0a225547704075/protocol/contracts/beanstalk/barn/FertilizerFacet.sol).
+{% endhint %}
+
 {% hint style="warning" %}
 Note that this page has not been updated to reflect the current state of Beanstalk, but is left here as a reference.
 {% endhint %}

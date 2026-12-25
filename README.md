@@ -18,7 +18,7 @@ The contract code can be found below. Beanstalk is deployed at [`0xD1A0060ba708B
 {% embed url="https://github.com/BeanstalkFarms/Beanstalk" %}
 
 * If you are looking for non-technical documentation about Beanstalk, check out the [Farmers' Almanac](https://docs.bean.money/almanac).
-* If you are looking for comprehensive formulas behind Beanstalk's mechanics, check out the [Beanstalk whitepaper](https://bean.money/beanstalk.pdf).
+* For formulas, see the [Beanstalk whitepaper](https://bean.money/beanstalk.pdf). For the December 24, 2026 Arbitrum changes, see [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210) and the [integration notes](misc/upgrade-history.md#arbitrum-update).
 * If you have any other questions while browsing the Agronomics Handbook, join the Beanstalk Discord and ask in the **(#🪵・development)** channel!
 
 Please share any feedback on the Agronomics Handbook in the **(#📜・docs-feedback)** channel in Discord and stay tuned for updates in **(#📜・docs-updates)**. You can submit a pull request to the Agronomics Handbook yourself [here](https://github.com/BeanstalkFarms/Agronomics-Handbook).

@@ -1,5 +1,13 @@
 # Market
 
+{% hint style="info" %}
+**Arbitrum · December 24, 2026**
+
+A partial fill cancels the remainder when it falls below the minimum fill. The buyer receives unused Beans in their Internal Balance and the seller keeps any unsold Pods.
+
+See [EBIP-26](https://github.com/BeanstalkFarms/Beanstalk/issues/1210).
+{% endhint %}
+
 {% hint style="warning" %}
 Note that this page has not been updated to reflect the current state of Beanstalk, but is left here as a reference.
 {% endhint %}
