@@ -17,7 +17,7 @@ The Beanstalk codebase currently uses several terms that are out of date with th
 | \[not explicitly referenced]             | Convert Whitelist   |
 | \[not explicitly referenced]             | Oracle Whitelist    |
 
-The following discrepancies are in the [Beanstalk Subgraph](broken-reference).
+The following discrepancies are in the [Beanstalk Subgraph](https://github.com/BeanstalkFarms/Beanstalk-Subgraphs).
 
 | Beanstalk Subgraph | Beanstalk term |
 | ------------------ | -------------- |
